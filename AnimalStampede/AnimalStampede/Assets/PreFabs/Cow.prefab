@@ -269,6 +269,9 @@ GameObject:
   - component: {fileID: 8588218080773028368}
   - component: {fileID: 4133896776860151401}
   - component: {fileID: 6202756448175517256}
+  - component: {fileID: 1440746650221235919}
+  - component: {fileID: 2233795328633685181}
+  - component: {fileID: 4113264958876198836}
   m_Layer: 0
   m_Name: Cow
   m_TagString: Untagged
@@ -285,7 +288,7 @@ Transform:
   m_GameObject: {fileID: 973987676599914637}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
-  m_LocalPosition: {x: 13.16, y: 0, z: 17}
+  m_LocalPosition: {x: 13.16, y: 0, z: 16.83}
   m_LocalScale: {x: 0.09, y: 0.09, z: 0.09}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -327,6 +330,51 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveForward
   speed: 7
+--- !u!65 &1440746650221235919
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 973987676599914637}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 16.953161, y: 32.349148, z: 50.563213}
+  m_Center: {x: 0.9647634, y: 16.393715, z: 0.37175548}
+--- !u!114 &2233795328633685181
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 973987676599914637}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8345cff2f98a9374c82efb2c0c586fcc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DestroyOutOfBounds
+--- !u!114 &4113264958876198836
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 973987676599914637}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 870015ea07c6ce946a10dd31b69d5055, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Detectcollisions
 --- !u!1 &1032545864974536730
 GameObject:
   m_ObjectHideFlags: 0

@@ -4001,6 +4001,9 @@ GameObject:
   - component: {fileID: 312435084961604508}
   - component: {fileID: 4403289498943661178}
   - component: {fileID: 1166591281523625103}
+  - component: {fileID: 2471972379628723179}
+  - component: {fileID: 6028176206940198360}
+  - component: {fileID: 8121034617232078680}
   m_Layer: 0
   m_Name: Bulldog
   m_TagString: Untagged
@@ -4095,6 +4098,51 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveForward
   speed: 10
+--- !u!65 &2471972379628723179
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6030336547199891601}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.24063364, y: 0.3351136, z: 0.37852377}
+  m_Center: {x: 0.008824005, y: 0.08762349, z: 0.030826533}
+--- !u!114 &6028176206940198360
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6030336547199891601}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8345cff2f98a9374c82efb2c0c586fcc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DestroyOutOfBounds
+--- !u!114 &8121034617232078680
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6030336547199891601}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 870015ea07c6ce946a10dd31b69d5055, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Detectcollisions
 --- !u!1 &6080163325342507166
 GameObject:
   m_ObjectHideFlags: 0

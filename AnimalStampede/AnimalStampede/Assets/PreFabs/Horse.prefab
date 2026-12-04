@@ -570,6 +570,9 @@ GameObject:
   - component: {fileID: 1931654245811447872}
   - component: {fileID: 2481019255803586409}
   - component: {fileID: 5897869651748664864}
+  - component: {fileID: 6808665647745416133}
+  - component: {fileID: 7574591421653423761}
+  - component: {fileID: 8744651121524477}
   m_Layer: 0
   m_Name: Horse
   m_TagString: Untagged
@@ -633,6 +636,51 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveForward
   speed: 3
+--- !u!65 &6808665647745416133
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1539429595184601696}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 14.208774, y: 39.546196, z: 48.846336}
+  m_Center: {x: -0.5759901, y: 17.95811, z: 4.143951}
+--- !u!114 &7574591421653423761
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1539429595184601696}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8345cff2f98a9374c82efb2c0c586fcc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DestroyOutOfBounds
+--- !u!114 &8744651121524477
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1539429595184601696}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 870015ea07c6ce946a10dd31b69d5055, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Detectcollisions
 --- !u!1 &2027744979066217436
 GameObject:
   m_ObjectHideFlags: 0
